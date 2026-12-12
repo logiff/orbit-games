@@ -893,7 +893,8 @@
         "img": "assets/icons/134.jpg",
         "url": "studyguide/pizza/betterrunner.html",
         "desc": "Deliver pizzas in this quirky, high-energy platformer.",
-        "category": "Gym Class"
+        "category": "Gym Class",
+        "unavailable": true
     },
     {
         "name": "Bottle Flip",
@@ -1262,7 +1263,7 @@
     {
         "name": "Super Mario 64",
         "img": "assets/icons/37.jpg",
-        "url": "studyguide/sm64/index.html",
+        "url": "studyguide/s64/index.html",
         "desc": "Beat bowser and rescue princess peach in the first and one of the best platformers of all time!",
         "category": "Gym Class"
     },
@@ -1318,7 +1319,7 @@
     {
         "name": "The impossible quiz",
         "img": "assets/icons/196.png",
-        "url": "studyguide/tiq/index.html",
+        "url": "studyguide/TIQ/index1.html",
         "desc": "Quiz",
         "category": "Pen & Paper"
     },

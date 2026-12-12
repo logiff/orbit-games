@@ -8,8 +8,8 @@ function LoadData() {
     var TitleData = localStorage.getItem("Title");
     var FaviData = localStorage.getItem("Favi");
     console.log("Loaded title `" + TitleData + "` with icon `" + "/" + FaviData + "`");
-    if (TitleData === null) {
-        document.title = "JustStudy";
+    if (TitleData === null || TitleData === "JustStudy" || TitleData === "SuperStudy") {
+        document.title = "Orbit";
         document.querySelector("link[rel='shortcut icon']").href = '/assets/img/favicon.ico';
     }
     else {
@@ -108,6 +108,8 @@ function MakeThing() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+    if (window.__orbitTeacherLoaded) return;
+    window.__orbitTeacherLoaded = true;
     MakeThing();
 });
 

@@ -5,6 +5,8 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KW15Q1QG97"></script>
 <script type="text/javascript" src="/assets/js/LoadData.js"></script>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>A Dance of Fire and Ice | Orbit</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <script src="UnityLoader.js"></script>
     <script>
@@ -14,18 +16,17 @@
       );
     </script>
     <style>
-      canvas{
-        width: 1500px;
-        height: 1000px;
-      }
+      html, body { width: 100%; height: 100%; }
+      body { display: flex; align-items: center; justify-content: center; }
+      #gameContainer { width: min(100vw, 150vh) !important; height: min(100vh, 66.6667vw) !important; }
+      #gameContainer canvas { width: 100% !important; height: 100% !important; touch-action: manipulation; }
     </style>
   </head>
   <body style="margin: 0px; overflow: hidden; background-color: black">
-    <center>
     <div
       id="gameContainer"
       style="width: 100%; height: 100%; margin: 0; background-color: black"
     ></div>
-    </center>
+
   </body>
 </html>
